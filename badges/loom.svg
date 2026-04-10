@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<rect width="256" height="256" fill="#0A0A0A"/>
+<defs>
+  <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/>
+  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="128" cy="128" r="76" fill="none" stroke="#cd9847" stroke-width="1" opacity="0.5"/>
+<circle cx="128" cy="128" r="81" fill="none" stroke="#cd9847" stroke-width="0.5" opacity="0.3"/>
+<polygon points="167.4,141.1 153.6,163.6 127.7,169.5 102.0,163.3 88.4,140.6 86.4,114.2 103.8,94.2 128.3,84.2 152.6,94.5 169.8,114.7" fill="#cd9847" opacity="0.30" filter="url(#glow)"/>
+<polygon points="182.4,146.1 151.6,160.8 127.6,185.4 104.0,160.6 73.3,145.4 89.6,115.3 94.6,81.4 128.2,87.6 162.0,81.8 166.5,115.7" fill="#c09a41" opacity="0.57" filter="url(#glow)"/>
+<polygon points="174.8,143.5 160.7,173.6 127.7,177.3 94.7,173.2 81.0,142.9 74.7,110.3 99.3,88.0 128.3,71.9 157.2,88.3 181.5,111.0" fill="#e0a742" opacity="0.37" filter="url(#glow)"/>
+<polygon points="168.3,141.4 154.7,165.2 127.7,170.5 100.8,164.9 87.5,140.9 84.5,113.6 103.3,93.5 128.3,82.2 153.2,93.8 171.7,114.1" fill="#d1955b" opacity="0.45" filter="url(#glow)"/>
+<circle cx="128" cy="128" r="4" fill="#D4A853" opacity="0.9"/>
+<circle cx="128" cy="128" r="2" fill="#0A0A0A"/>
+<line x1="145.6" y1="133.8" x2="195.4" y2="150.4" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="127.9" y1="146.5" x2="127.6" y2="199.0" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="110.4" y1="133.6" x2="60.3" y2="149.5" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="117.2" y1="113.0" x2="86.6" y2="70.3" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="139.0" y1="113.1" x2="170.1" y2="70.8" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<text x="128" y="245" text-anchor="middle" fill="#D4A853" font-family="monospace" font-size="10" opacity="0.6">LOOM</text>
+</svg>

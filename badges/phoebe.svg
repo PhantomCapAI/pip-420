@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<rect width="256" height="256" fill="#0A0A0A"/>
+<defs>
+  <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/>
+  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="128" cy="128" r="75" fill="none" stroke="#c6984c" stroke-width="1" opacity="0.5"/>
+<circle cx="128" cy="128" r="80" fill="none" stroke="#c6984c" stroke-width="0.5" opacity="0.3"/>
+<polygon points="131.4,177.5 84.0,157.5 83.4,106.1 124.4,75.1 169.2,100.3 175.6,151.3" fill="#c6984c" opacity="0.71" filter="url(#glow)"/>
+<polygon points="132.3,190.9 89.2,154.1 71.3,100.2 124.8,81.4 180.4,92.8 170.0,148.6" fill="#de9648" opacity="0.37" filter="url(#glow)"/>
+<polygon points="130.9,170.7 95.8,149.6 89.6,109.2 125.4,89.3 163.5,104.2 162.8,145.1" fill="#e7b965" opacity="0.35" filter="url(#glow)"/>
+<polygon points="131.6,181.7 92.0,152.2 79.7,104.3 125.1,84.7 172.6,98.0 167.0,147.1" fill="#e5b544" opacity="0.68" filter="url(#glow)"/>
+<circle cx="128" cy="128" r="4" fill="#D4A853" opacity="0.9"/>
+<circle cx="128" cy="128" r="2" fill="#0A0A0A"/>
+<line x1="129.3" y1="147.0" x2="132.7" y2="197.8" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="110.9" y1="119.6" x2="65.1" y2="97.2" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="143.8" y1="117.4" x2="186.1" y2="89.0" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<text x="128" y="245" text-anchor="middle" fill="#D4A853" font-family="monospace" font-size="10" opacity="0.6">PHOEBE</text>
+</svg>

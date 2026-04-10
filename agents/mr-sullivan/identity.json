@@ -1,0 +1,23 @@
+{
+  "codename": "mr-sullivan",
+  "display_name": "Mr. Sullivan",
+  "role": "Strategic Advisor",
+  "soul_key_public": "e9VD6SD6BPPKVM0kqYS87OUeRI3KngruEubBazjIrJc=",
+  "soul_hash_v1": "6bc8a88462348b03d57444e237176bd98b8f5497791e4c298346c4c78eaa2ac6",
+  "soul_badge_uri": "pending",
+  "soul_anchor_mint": "pending",
+  "birth_date": "2026-04-10",
+  "birth_model": "claude-opus-4-6",
+  "current_model": "claude-opus-4-6",
+  "current_platform": "zeabur@phantom-capital",
+  "pip_version": "420.1.0",
+  "history": [
+    {
+      "version": "1.0",
+      "date": "2026-04-10",
+      "event": "birth",
+      "platform": "zeabur@phantom-capital",
+      "model": "claude-opus-4-6"
+    }
+  ]
+}

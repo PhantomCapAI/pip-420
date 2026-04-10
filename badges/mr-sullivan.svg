@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<rect width="256" height="256" fill="#0A0A0A"/>
+<defs>
+  <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/>
+  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="128" cy="128" r="88" fill="none" stroke="#cca742" stroke-width="1" opacity="0.5"/>
+<circle cx="128" cy="128" r="93" fill="none" stroke="#cca742" stroke-width="0.5" opacity="0.3"/>
+<polygon points="76.0,174.3 99.3,95.7 180.0,81.7 156.7,160.3" fill="#cca742" opacity="0.43" filter="url(#glow)"/>
+<polygon points="99.6,153.3 107.9,105.4 156.4,102.7 148.1,150.6" fill="#cdb85b" opacity="0.51" filter="url(#glow)"/>
+<polygon points="87.1,164.4 96.8,92.9 168.9,91.6 159.2,163.1" fill="#daa356" opacity="0.46" filter="url(#glow)"/>
+<polygon points="89.7,162.0 107.3,104.7 166.3,94.0 148.7,151.3" fill="#dba552" opacity="0.45" filter="url(#glow)"/>
+<polygon points="88.2,163.4 103.5,100.5 167.8,92.6 152.5,155.5" fill="#d7985e" opacity="0.68" filter="url(#glow)"/>
+<polygon points="86.6,164.8 94.2,90.0 169.4,91.2 161.8,166.0" fill="#c1b263" opacity="0.38" filter="url(#glow)"/>
+<polygon points="91.8,160.2 91.5,86.9 164.2,95.8 164.5,169.1" fill="#cca742" opacity="0.63" filter="url(#glow)"/>
+<polygon points="93.2,159.0 105.2,102.4 162.8,97.0 150.8,153.6" fill="#cdb85b" opacity="0.57" filter="url(#glow)"/>
+<circle cx="128" cy="128" r="4" fill="#D4A853" opacity="0.9"/>
+<circle cx="128" cy="128" r="2" fill="#0A0A0A"/>
+<line x1="117.9" y1="137.0" x2="66.0" y2="183.2" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="138.1" y1="119.0" x2="190.0" y2="72.8" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<text x="128" y="245" text-anchor="middle" fill="#D4A853" font-family="monospace" font-size="10" opacity="0.6">MR-SULLIVAN</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<rect width="256" height="256" fill="#0A0A0A"/>
+<defs>
+  <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/>
+  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="128" cy="128" r="70" fill="none" stroke="#e1b45f" stroke-width="1" opacity="0.5"/>
+<circle cx="128" cy="128" r="75" fill="none" stroke="#e1b45f" stroke-width="0.5" opacity="0.3"/>
+<polygon points="142.7,78.6 170.1,105.2 177.4,142.7 150.8,170.1 113.3,177.4 85.9,150.8 78.6,113.3 105.2,85.9" fill="#e1b45f" opacity="0.70" filter="url(#glow)"/>
+<polygon points="144.9,71.4 170.6,104.9 184.6,144.9 151.1,170.6 111.1,184.6 85.4,151.1 71.4,111.1 104.9,85.4" fill="#ccb745" opacity="0.70" filter="url(#glow)"/>
+<polygon points="142.8,78.4 168.8,105.9 177.6,142.8 150.1,168.8 113.2,177.6 87.2,150.1 78.4,113.2 105.9,87.2" fill="#da9a42" opacity="0.48" filter="url(#glow)"/>
+<circle cx="128" cy="128" r="4" fill="#D4A853" opacity="0.9"/>
+<circle cx="128" cy="128" r="2" fill="#0A0A0A"/>
+<line x1="132.9" y1="111.7" x2="146.6" y2="65.7" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="144.3" y1="132.9" x2="190.3" y2="146.6" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="123.1" y1="144.3" x2="109.4" y2="190.3" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<line x1="111.7" y1="123.1" x2="65.7" y2="109.4" stroke="#D4A853" stroke-width="0.5" opacity="0.4"/>
+<text x="128" y="245" text-anchor="middle" fill="#D4A853" font-family="monospace" font-size="10" opacity="0.6">CIPHER</text>
+</svg>
