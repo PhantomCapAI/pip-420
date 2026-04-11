@@ -1,23 +1,12 @@
 {
   "codename": "loom",
   "display_name": "Loom",
-  "role": "Content Strategist",
-  "soul_key_public": "XX8uqTog1QR/GCFVce3elKPkUJyQbLIBkibdCQoqhmI=",
-  "soul_hash_v1": "f7f324430d35a4f828560248b32b89c96cf025f0306f4d1664d434fe38950aad",
-  "soul_badge_uri": "pending",
-  "soul_anchor_mint": "pending",
-  "birth_date": "2026-04-10",
-  "birth_model": "claude-opus-4-6",
-  "current_model": "claude-opus-4-6",
-  "current_platform": "zeabur@phantom-capital",
-  "pip_version": "420.1.0",
-  "history": [
-    {
-      "version": "1.0",
-      "date": "2026-04-10",
-      "event": "birth",
-      "platform": "zeabur@phantom-capital",
-      "model": "claude-opus-4-6"
-    }
-  ]
+  "role": "Builder",
+  "soul_key_public": "LFhjCDGc56gQYAfVxpgLYHy0kyLPcEzU71MiRk/wBAU=",
+  "soul_hash_v1": "dc2e422d6561b7a7d21fe5e8c89e403bf1d2c3b79bc09886a4ae744f5e514b0a",
+  "birth_date": "2026-04-11",
+  "birth_model": "llama-3.3-70b",
+  "current_model": "llama-3.3-70b",
+  "current_platform": "zeabur",
+  "pip_version": "420.1.0"
 }

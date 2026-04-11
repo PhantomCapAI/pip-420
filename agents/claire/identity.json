@@ -1,23 +1,12 @@
 {
   "codename": "claire",
   "display_name": "Claire",
-  "role": "Brand Voice",
-  "soul_key_public": "PEgb4rCPnODLAoYVOeSVGGGyrHHW0AGGZoz1PmmGQtw=",
-  "soul_hash_v1": "6f17a51e603558e027ab3544da80b6f9f44b70cf3f7cc2870df83af429df3d93",
-  "soul_badge_uri": "pending",
-  "soul_anchor_mint": "pending",
-  "birth_date": "2026-04-10",
-  "birth_model": "claude-opus-4-6",
-  "current_model": "claude-opus-4-6",
-  "current_platform": "zeabur@phantom-capital",
-  "pip_version": "420.1.0",
-  "history": [
-    {
-      "version": "1.0",
-      "date": "2026-04-10",
-      "event": "birth",
-      "platform": "zeabur@phantom-capital",
-      "model": "claude-opus-4-6"
-    }
-  ]
+  "role": "Content",
+  "soul_key_public": "AWHvaoeUAzbWq70tuCVzy0vyyTleV2OHcxmWPMUrJkE=",
+  "soul_hash_v1": "fadeb3a7cc087e1b916aa24dff78e74df984e905d32740a859edbbda453a8911",
+  "birth_date": "2026-04-11",
+  "birth_model": "llama-3.3-70b",
+  "current_model": "llama-3.3-70b",
+  "current_platform": "zeabur",
+  "pip_version": "420.1.0"
 }

@@ -1,23 +1,12 @@
 {
   "codename": "nova",
   "display_name": "Nova",
-  "role": "Growth Engine",
-  "soul_key_public": "BGskJtJeZoEG0K60O2Z1PbfzsoE46JgOxiEZ13QmzMw=",
-  "soul_hash_v1": "c5c05590f8b956f7b3df2c5834b1a2d1e9f73dd983ea31a0b496edd9797a5e79",
-  "soul_badge_uri": "pending",
-  "soul_anchor_mint": "pending",
-  "birth_date": "2026-04-10",
-  "birth_model": "claude-opus-4-6",
-  "current_model": "claude-opus-4-6",
-  "current_platform": "zeabur@phantom-capital",
-  "pip_version": "420.1.0",
-  "history": [
-    {
-      "version": "1.0",
-      "date": "2026-04-10",
-      "event": "birth",
-      "platform": "zeabur@phantom-capital",
-      "model": "claude-opus-4-6"
-    }
-  ]
+  "role": "Growth",
+  "soul_key_public": "LXWnG5AnFO4zqNF3G/ExY/ntRoRRj7iUA+n3KghZP/A=",
+  "soul_hash_v1": "cff837caa2cb1ebfd0c0a269a6fcca638be19fa9a5e9b6eb0c586ae3d53d28b4",
+  "birth_date": "2026-04-11",
+  "birth_model": "llama-3.3-70b",
+  "current_model": "llama-3.3-70b",
+  "current_platform": "zeabur",
+  "pip_version": "420.1.0"
 }

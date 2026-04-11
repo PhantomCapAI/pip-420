@@ -2,22 +2,11 @@
   "codename": "phoebe",
   "display_name": "Phoebe",
   "role": "Orchestrator",
-  "soul_key_public": "WjUR+RbUnPQPAMqSUlZXZkKkvvIPNCBp8X9NDOvZISI=",
-  "soul_hash_v1": "7901b9da3da67c0d6ecad127ed7625992d0a1bbe9549c3ba748e959a213edce8",
-  "soul_badge_uri": "pending",
-  "soul_anchor_mint": "pending",
-  "birth_date": "2026-04-10",
-  "birth_model": "claude-opus-4-6",
-  "current_model": "claude-opus-4-6",
-  "current_platform": "zeabur@phantom-capital",
-  "pip_version": "420.1.0",
-  "history": [
-    {
-      "version": "1.0",
-      "date": "2026-04-10",
-      "event": "birth",
-      "platform": "zeabur@phantom-capital",
-      "model": "claude-opus-4-6"
-    }
-  ]
+  "soul_key_public": "aNXEM7d1iIkUR3E4oPvypEFyLkgHZcuBFSvOosH6L6U=",
+  "soul_hash_v1": "04d73c2b24650faee0dcfc7a6d1e500d630ec3762fa5c767cf1b55537b500907",
+  "birth_date": "2026-04-11",
+  "birth_model": "claude-sonnet-4-6",
+  "current_model": "claude-sonnet-4-6",
+  "current_platform": "zeabur",
+  "pip_version": "420.1.0"
 }
